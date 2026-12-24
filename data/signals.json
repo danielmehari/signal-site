@@ -81,7 +81,7 @@
    "symbol": "ETHUSDT",
    "track": "v1",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 1533.6232,
    "sl": 1588.9433,
    "tp": 1441.4231,
@@ -90,7 +90,13 @@
     "atr": 36.88,
     "volx": 1.25,
     "trend": "ከ EMA200 በታች"
-   }
+   },
+   "exit": 1589.2611,
+   "reason": "SL",
+   "R": -1.062,
+   "closed": "2026-12-24 12:00",
+   "candles": 24,
+   "tags": []
   },
   {
    "id": "ETHUSDT-H1-2026-12-20 12:00",
@@ -115,7 +121,7 @@
    "symbol": "ETHUSDT",
    "track": "H2",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 1533.6232,
    "sl": 1588.9433,
    "tp": 1441.4231,
@@ -124,7 +130,13 @@
     "atr": 36.88,
     "volx": 1.25,
     "trend": "ከ EMA200 በታች"
-   }
+   },
+   "exit": 1589.2611,
+   "reason": "SL",
+   "R": -1.062,
+   "closed": "2026-12-24 12:00",
+   "candles": 24,
+   "tags": []
   },
   {
    "id": "ETHUSDT-H3-2026-12-20 12:00",
@@ -132,7 +144,7 @@
    "symbol": "ETHUSDT",
    "track": "H3",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 1533.6232,
    "sl": 1588.9433,
    "tp": 1441.4231,
@@ -141,7 +153,13 @@
     "atr": 36.88,
     "volx": 1.25,
     "trend": "ከ EMA200 በታች"
-   }
+   },
+   "exit": 1589.2611,
+   "reason": "SL",
+   "R": -1.062,
+   "closed": "2026-12-24 12:00",
+   "candles": 24,
+   "tags": []
   },
   {
    "id": "BTCUSDT-v1-2026-12-23 00:00",
@@ -149,7 +167,7 @@
    "symbol": "BTCUSDT",
    "track": "v1",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 47034.4512,
    "sl": 48752.4736,
    "tp": 44171.0807,
@@ -158,7 +176,13 @@
     "atr": 1145.35,
     "volx": 1.59,
     "trend": "ከ EMA200 በታች"
-   }
+   },
+   "exit": 48762.2241,
+   "reason": "SL",
+   "R": -1.061,
+   "closed": "2026-12-24 12:00",
+   "candles": 9,
+   "tags": []
   },
   {
    "id": "BTCUSDT-H1-2026-12-23 00:00",
@@ -166,7 +190,7 @@
    "symbol": "BTCUSDT",
    "track": "H1",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 47034.4512,
    "sl": 49897.8218,
    "tp": 42453.0584,
@@ -175,7 +199,13 @@
     "atr": 1145.35,
     "volx": 1.59,
     "trend": "ከ EMA200 በታች"
-   }
+   },
+   "exit": 49907.8014,
+   "reason": "SL",
+   "R": -1.037,
+   "closed": "2026-12-24 12:00",
+   "candles": 9,
+   "tags": []
   },
   {
    "id": "BTCUSDT-H2-2026-12-23 00:00",
@@ -183,7 +213,7 @@
    "symbol": "BTCUSDT",
    "track": "H2",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 47034.4512,
    "sl": 48752.4736,
    "tp": 44171.0807,
@@ -192,7 +222,13 @@
     "atr": 1145.35,
     "volx": 1.59,
     "trend": "ከ EMA200 በታች"
-   }
+   },
+   "exit": 48762.2241,
+   "reason": "SL",
+   "R": -1.061,
+   "closed": "2026-12-24 12:00",
+   "candles": 9,
+   "tags": []
   },
   {
    "id": "BTCUSDT-H3-2026-12-23 00:00",
@@ -200,7 +236,7 @@
    "symbol": "BTCUSDT",
    "track": "H3",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 47034.4512,
    "sl": 48752.4736,
    "tp": 44171.0807,
@@ -209,7 +245,13 @@
     "atr": 1145.35,
     "volx": 1.59,
     "trend": "ከ EMA200 በታች"
-   }
+   },
+   "exit": 48762.2241,
+   "reason": "SL",
+   "R": -1.061,
+   "closed": "2026-12-24 12:00",
+   "candles": 9,
+   "tags": []
   },
   {
    "id": "SOLUSDT-v1-2026-12-23 00:00",
@@ -217,7 +259,7 @@
    "symbol": "SOLUSDT",
    "track": "v1",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 58.3683,
    "sl": 60.7457,
    "tp": 54.406,
@@ -226,7 +268,15 @@
     "atr": 1.58,
     "volx": 1.51,
     "trend": "ከ EMA200 በታች"
-   }
+   },
+   "exit": 60.7578,
+   "reason": "SL",
+   "R": -1.055,
+   "closed": "2026-12-24 12:00",
+   "candles": 9,
+   "tags": [
+    "ማሳደድ"
+   ]
   },
   {
    "id": "SOLUSDT-H1-2026-12-23 00:00",
@@ -251,7 +301,7 @@
    "symbol": "SOLUSDT",
    "track": "H3",
    "side": "SHORT",
-   "status": "OPEN",
+   "status": "LOSS",
    "entry": 58.3683,
    "sl": 60.7457,
    "tp": 54.406,
@@ -260,18 +310,160 @@
     "atr": 1.58,
     "volx": 1.51,
     "trend": "ከ EMA200 በታች"
+   },
+   "exit": 60.7578,
+   "reason": "SL",
+   "R": -1.055,
+   "closed": "2026-12-24 12:00",
+   "candles": 9,
+   "tags": [
+    "ማሳደድ"
+   ]
+  },
+  {
+   "id": "BTCUSDT-v1-2026-12-24 16:00",
+   "time": "2026-12-24 16:00",
+   "symbol": "BTCUSDT",
+   "track": "v1",
+   "side": "SHORT",
+   "status": "OPEN",
+   "entry": 48353.4774,
+   "sl": 49907.8108,
+   "tp": 45762.9217,
+   "snap": {
+    "rsi": 59.8,
+    "atr": 1036.22,
+    "volx": 1.45,
+    "trend": "ከ EMA200 በታች"
+   }
+  },
+  {
+   "id": "BTCUSDT-H1-2026-12-24 16:00",
+   "time": "2026-12-24 16:00",
+   "symbol": "BTCUSDT",
+   "track": "H1",
+   "side": "SHORT",
+   "status": "OPEN",
+   "entry": 48353.4774,
+   "sl": 50944.033,
+   "tp": 44208.5883,
+   "snap": {
+    "rsi": 59.8,
+    "atr": 1036.22,
+    "volx": 1.45,
+    "trend": "ከ EMA200 በታች"
+   }
+  },
+  {
+   "id": "BTCUSDT-H2-2026-12-24 16:00",
+   "time": "2026-12-24 16:00",
+   "symbol": "BTCUSDT",
+   "track": "H2",
+   "side": "SHORT",
+   "status": "OPEN",
+   "entry": 48353.4774,
+   "sl": 49907.8108,
+   "tp": 45762.9217,
+   "snap": {
+    "rsi": 59.8,
+    "atr": 1036.22,
+    "volx": 1.45,
+    "trend": "ከ EMA200 በታች"
+   }
+  },
+  {
+   "id": "BTCUSDT-H3-2026-12-24 16:00",
+   "time": "2026-12-24 16:00",
+   "symbol": "BTCUSDT",
+   "track": "H3",
+   "side": "SHORT",
+   "status": "OPEN",
+   "entry": 48353.4774,
+   "sl": 49907.8108,
+   "tp": 45762.9217,
+   "snap": {
+    "rsi": 59.8,
+    "atr": 1036.22,
+    "volx": 1.45,
+    "trend": "ከ EMA200 በታች"
+   }
+  },
+  {
+   "id": "ETHUSDT-v1-2026-12-24 16:00",
+   "time": "2026-12-24 16:00",
+   "symbol": "ETHUSDT",
+   "track": "v1",
+   "side": "SHORT",
+   "status": "OPEN",
+   "entry": 1533.6932,
+   "sl": 1587.6771,
+   "tp": 1443.72,
+   "snap": {
+    "rsi": 52.8,
+    "atr": 35.99,
+    "volx": 1.23,
+    "trend": "ከ EMA200 በታች"
+   }
+  },
+  {
+   "id": "ETHUSDT-H3-2026-12-24 16:00",
+   "time": "2026-12-24 16:00",
+   "symbol": "ETHUSDT",
+   "track": "H3",
+   "side": "SHORT",
+   "status": "OPEN",
+   "entry": 1533.6932,
+   "sl": 1587.6771,
+   "tp": 1443.72,
+   "snap": {
+    "rsi": 52.8,
+    "atr": 35.99,
+    "volx": 1.23,
+    "trend": "ከ EMA200 በታች"
+   }
+  },
+  {
+   "id": "SOLUSDT-v1-2026-12-24 16:00",
+   "time": "2026-12-24 16:00",
+   "symbol": "SOLUSDT",
+   "track": "v1",
+   "side": "SHORT",
+   "status": "OPEN",
+   "entry": 59.788,
+   "sl": 61.9199,
+   "tp": 56.235,
+   "snap": {
+    "rsi": 53.9,
+    "atr": 1.42,
+    "volx": 1.24,
+    "trend": "ከ EMA200 በታች"
+   }
+  },
+  {
+   "id": "SOLUSDT-H3-2026-12-24 16:00",
+   "time": "2026-12-24 16:00",
+   "symbol": "SOLUSDT",
+   "track": "H3",
+   "side": "SHORT",
+   "status": "OPEN",
+   "entry": 59.788,
+   "sl": 61.9199,
+   "tp": 56.235,
+   "snap": {
+    "rsi": 53.9,
+    "atr": 1.42,
+    "volx": 1.24,
+    "trend": "ከ EMA200 በታች"
    }
   }
  ],
  "markets": {
   "BTCUSDT": {
-   "price": 48318.37,
-   "candle": "2026-12-24 08:00",
-   "rsi": 63.3,
+   "price": 48363.15,
+   "candle": "2026-12-24 16:00",
+   "rsi": 59.8,
    "trend": "ከ EMA200 በታች",
    "closes": [
-    50577.87,
-    49916.86,
     50433.05,
     48896.06,
     48477.46,
@@ -359,17 +551,17 @@
     47067.71,
     47168.4,
     47820.59,
-    48318.37
+    48318.37,
+    49370.35,
+    48363.15
    ]
   },
   "ETHUSDT": {
-   "price": 1563.85,
-   "candle": "2026-12-24 08:00",
-   "rsi": 60.8,
+   "price": 1534.0,
+   "candle": "2026-12-24 16:00",
+   "rsi": 52.8,
    "trend": "ከ EMA200 በታች",
    "closes": [
-    1527.06,
-    1493.41,
     1510.15,
     1481.08,
     1481.61,
@@ -457,17 +649,17 @@
     1526.26,
     1529.91,
     1554.06,
-    1563.85
+    1563.85,
+    1578.29,
+    1534.0
    ]
   },
   "SOLUSDT": {
-   "price": 60.5,
-   "candle": "2026-12-24 08:00",
-   "rsi": 60.0,
+   "price": 59.8,
+   "candle": "2026-12-24 16:00",
+   "rsi": 53.9,
    "trend": "ከ EMA200 በታች",
    "closes": [
-    62.82,
-    61.64,
     62.36,
     60.82,
     60.64,
@@ -555,9 +747,11 @@
     59.24,
     59.11,
     59.78,
-    60.5
+    60.5,
+    61.38,
+    59.8
    ]
   }
  },
- "checked": "2026-12-24 15:26 UTC"
+ "checked": "2026-12-24 21:01 UTC"
 }
